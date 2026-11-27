@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <title>My Personal Webiste</title>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+
+<style>
+
+a:link, a:visited {
+  background-color: #7082a2;
+  color: black;
+  border: 2px solid #5d6c86;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+a:hover, a:active {
+  background-color: #525e74;
+  color: white;
+}
+.socials{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0 3rem 0;
+}
+.socials li{
+  margin: 0 10px;
+}
+.socials a{
+  text-decoration: none;
+  color: #fff;
+}
+.socials a i{
+  font-size: 1.1rem;
+  transition: color .4s ease;
+}
+.socials a:hover i{
+  color: rgb(0, 0, 0);
+}
+
+.cd__main{
+    max-width: 720px;
+}
+
+img
+{
+	       max-width: 220px;
+               height: auto;
+}
+
+
+@media (min-width: 20em)
+{
+.image-right
+	{
+		display: flex;
+		
+    margin-left: 200px;
+	}
+
+
+	.image-right img
+	{
+		order: 1;
+		margin-left: 10px;
+		float: right; 
+	}
+	
+	.image-right::after
+	{
+		content: "";
+  	display: block;
+		clear: both;
+	}
+}
+
+@media (min-width: 20em)
+{
+ .image-right img
+	{
+		flex-shrink: 0;
+	}
+
+}
+  .grid-container {
+  display: inline-grid;
+grid-template-columns: auto auto auto auto;
+  row-gap: 0px;
+  column-gap: 0px;
+  padding: 10px;
+  margin-left: 220px;
+
+
+
+}
+.grid-item {
+  background-color: #ffffff;
+  border: 5px solid #504d4d;
+  height: 220px;
+  align-content: center;
+}
+
+body {
+  background-image: url(bg.jpg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+
+</style>
+</head>
+
+<body>
+
+
+
+    <header style="padding: 30px;text-align: center;background: #7082a2;font-family:helvetica ;">
+    <nav>
+     <a href="#">Home</a>
+     <a href="#">Profile</a>
+      <a href="#">Blogs</a>
+    </nav>
+    </header>
+
+<hr style="height:2px;border-width:0;color:rgb(255, 255, 255);background-color:rgb(41, 64, 102)">
+
+  <br><br><br><br><br><br>
+
+    
+
+  <center>
+     <h1 style="font-family:Bahnschrift;color:#7082a2;">About me</h1>
+  </center>
+
+
+
+
+
+
+  <div class="image-right">
+      <img src="e:\personal web\main.jpg">
+        
+		  <section align="left" style="font-family:Verdana; font-size:20px; height:400px; width: 700px;margin-left: 
+      100px; background-color: #ffffff;color:#5d6c86; padding: 5px;">
+    <p>Hi! I'm Maria Zhullianne Abaloyan, or Lia for short and I was born on June 16, so I am currently 17 years old. 
+      I recently just graduated as a highschool student and is now
+      A senior high ICT student, studying at Lagro Highschool.
+    <br><br>
+     To know me a bit more, I may be shy and quiet when we get to know eachother, but I slowly open up once I get to know you for awhile.
+    I really adore drawing and sketching. which is why it is my hobby, along with playing games.
+    <br><br>
+    I chose ICT as my course beacause I wanted to be able to learn how to code my own game and to be able to make my father proud since I chose to follow his footsteps.  </p>
+      
+    
+    </section>
+  </div>
+
+
+
+
+<hr style="height:2px;border-width:0;color:rgb(255, 255, 255);background-color:rgb(222, 235, 255)">
+
+
+
+<center>
+    <h1 style="font-family:Bahnschrift;color:#7082a2;">Photo Gallery</h1>
+</center>
+
+<!-- Photo Grid -->
+
+<div class="grid-container">
+  <div class="grid-item"><img src="e:\personal web\photo 1.jpg"></div> 
+  <div class="grid-item"><img src="e:\personal web\photo 3 .jpg"></div>  
+  <div class="grid-item"><img src="e:\personal web\photo 5.jpg"></div>
+  <div class="grid-item"><img src="e:\personal web\photo 2.jpg"></div>
+  <div class="grid-item"><img src="e:\personal web\photo 4  .jpg"></div> 
+  <div class="grid-item"><img src="e:\personal web\Photo 7.jpg"></div>
+  <div class="grid-item"><img src="e:\personal web\photo 8.jpg"></div>
+
+  <div class="grid-item"><video controls width="222" height="222"><source src="e:\personal web\video.mp4"></src></video></div>
+
+</div>
+
+
+
+
+<hr style="height:2px;border-width:0;color:rgb(255, 255, 255);background-color:rgb(222, 235, 255)">
+  <br>
+
+      <table align="center">
+        <h1 align="center" style="font-family:Bahnschrift;color:#7082a2">Leave a message!</h1>
+         <form style="font-family:Verdana, Geneva, Tahoma, sans-serif;color:#7082a2">
+
+          <tr>
+          <td style="font-family:Verdana, Geneva, Tahoma, sans-serif;color:#7082a2">First name:</td>
+          <td><input type="text" name="First name"></td>
+            <td></td><td></td>
+          <td style="font-family:Verdana, Geneva, Tahoma, sans-serif;color:#7082a2">Last name:</td>  
+          <td><input type="text" name="Last name"></td>
+          </tr>
+          <td></td>
+          <tr>
+          <td style="font-family:Verdana, Geneva, Tahoma, sans-serif;color:#7082a2">Email:</td>
+          <td><input type="text" name="First name"></td>
+            <td></td><td></td>
+          <td style="font-family:Verdana, Geneva, Tahoma, sans-serif;color:#7082a2">Message:</td>  
+          <td><input type="text" name="Last name"></td>
+          </tr>
+          <tr>
+            <td></td>
+              <td><input type="submit" style="background-color: #525e74;"></td>
+          </tr>
+        
+          </form>
+     </table>
+
+  <br>
+<hr style="width: 1200px;height:2px;border-width:0;color:rgb(255, 255, 255);background-color:rgb(96, 112, 154)">
+
+  <audio controls autoplay muted loop style=" margin-right: 96px; margin-left: 530px;">
+    <source src="e:\personal web\mp3 music.mp3" type="audio/mpeg">
+    <source src="e:\personal web\mp3 music.mp3" type="audio/wav">
+  </audio>
+
+  <p style="font: size 20px; font-family:Bahnschrift;color:#7082a2" align="center">favorite song</p>
+
+<hr style="width: 1200px;height:2px;border-width:0;color:rgb(255, 255, 255);background-color:rgb(96, 112, 154)">
+    
+    <footer style=" height: 70px; width: 96vw; font-family:Open Sans; padding-top: 2px; color: #fff;">
+
+      <div class="footer-content">
+          <ul class="socials">
+            <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fa fa-youtube"></i></a></li></ul>
+          </ul>  
+      </div>
+
+    </footer>
+
+<hr style="width: 1200px;height:2px;border-width:0;color:rgb(255, 255, 255);background-color:rgb(96, 112, 154)">
+
+  <center>
+  <h2 style="font-family:Bahnschrift;color:#7082a2">Maria Zhullianne Abaloyan</h2>
+  <h4 style="font-family:Bahnschrift;color:#7082a2">11 - Zuckerberg</h4>
+  </center>
+
+</body>
+</html>
