@@ -9,8 +9,8 @@ body{
     color: #eeece8;
     background-color: #fff7d7;
     background-image: url(Bg_WEB.png) ;
-    background-repeat: no-repeat;
-    background-size: contain;
+    background-repeat: repeat-y;
+    background-size:contain;
     min-height: 100vh;
 }
 
@@ -112,9 +112,8 @@ header {
     transform: translateY(-8px) rotate(-45deg);
 }
 
-/*HERO
+
 .hero{
-    background: url(bgr.jpg);
     max-width: 200%;
     background-repeat: no-repeat;
     background-attachment: fixed; 
@@ -130,13 +129,14 @@ header {
     flex-direction: row-reverse;
     align-items: center;
     gap: 40px;
+    
 
 }
 .container img {
     width: 100%;
-    max-width: 400px;
     object-fit: cover;
     vertical-align: middle;
+    border-radius: 50%;
 }
 
 .tw-hero {
