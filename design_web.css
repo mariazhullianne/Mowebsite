@@ -111,89 +111,113 @@ header {
 .menu-toggle[aria-expanded="true"].bar:nth-child(1){
     transform: translateY(-8px) rotate(-45deg);
 }
-/*About me*/
-.about-section{
-padding-top: 4vh;
-height: 96vh;
-margin: 0 10rem;
-box-sizing: border-box;
-min-height: fit-content;
+
+/*ABOUT*/
+.about-section {
+    padding: 4vh 8rem;
+    min-height: 80vh;
+    box-sizing: border-box;
 }
 
-.section-container{
-    display: flex;
-}
-
-#about{
+#about {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 5rem;
-    height: 80vh;
 }
-.about-image{
+
+.about-image {
     display: flex;
-    height: 350px;
-    width: 400px;
-    margin: auto 0;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    max-width: 100%;
 }
-.about-text{
+
+.about-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: contain;
+}
+
+.section-container {
+    display: flex;
+    flex: 1;
+}
+
+.about-text {
     align-self: center;
     text-align: center;
+    max-width: 650px;
+    background-color: #59839b;
+    padding: 5px;
+    border-radius: 20px;
 }
-.about-text h1{
-    font-size: 3rem;
-    text-align: center;
-}
-.about-text p{
-    font-weight: 600;
-    font-size: 1.60rem;
+
+.about-text h1 {
+    font-size: 2rem;   
+    margin-top: 10px;
     margin-bottom: 1rem;
 }
-.about-btns{
+
+.about-text p {
+    font-weight: 200;
+    font-size: clamp(1rem, 2.5vw, 1.6rem);
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.about-btns {
     display: flex;
     justify-content: center;
     gap: 1rem;
+    flex-wrap: wrap;
+    margin: 10px;
 }
 
-.btn{
+.btn {
     font-weight: 600;
     transition: all 300ms ease;
     padding: 1rem;
     width: 8rem;
     border-radius: 3rem;
+    cursor: pointer;
 }
 
 .btn-prof,
-.btn-con{
+.btn-con {
     border: #51666b 0.1rem solid;
 }
 
-.btn-prof:hover,
-.btn-con:hover{
-   cursor: pointer;
-}
-
-.btn-prof,
-.btn-con:hover{
-    background-color: #6a8a92;
+.btn-prof {
+    background-color: #6a8a92   ;
     color: white;
 }
-.btn-con{  
-    background-color: #ffffff;
+
+.btn-con {
+    background-color: white;
     color: #395258;
 }
+
 .btn-prof:hover,
-.btn-con{
-    background-color: #3d4f63;
-    color:#ffffff;
+.btn-con:hover {
+    background-color: #9eceda;
+    color: white;
 }
- 
+
+
 /*SKILLS*/
+.skills{
+    background: #ffffff;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.716) 6%, rgba(156, 196, 213, 1) 55%, rgba(171, 211, 224, 1) 68%, rgba(255, 255, 255, 0.442) 100%);
+    padding: 10px;
+}
 .skill-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px,2fr));
     gap: 2rem;
-    margin: 55px;
+    margin: 15px;
 }
 
 .skill-title{
@@ -201,6 +225,7 @@ min-height: fit-content;
     font-size: 4rem;
     font-weight: 600;
     margin-bottom: 3rem;
+    color: #395258;
 }
 
 .s-card {
@@ -214,7 +239,7 @@ min-height: fit-content;
     border: 2px solid #51666b;
     border-radius: 3rem;
     cursor: pointer;
-    background-color: white;
+    background-color: rgb(215, 230, 243);
     color: #51666b;
     transition: 0.3s ease-in-out;
 }
@@ -239,6 +264,7 @@ min-height: fit-content;
 }
 
 .portfolio-card{
+    margin:10px;
     padding: 3rem 2rem;
     display: flex;
     flex-direction: column;
@@ -307,7 +333,8 @@ min-height: fit-content;
     align-items: start;
     gap: 20px;
     padding: 20px;
-    background-color: #a9cad2;
+    background: #7182a6;
+    background: radial-gradient(circle, rgba(113, 130, 166, 1) 0%, rgba(148, 187, 233, 1) 100%);
     border-radius: 50px;
 }
 
@@ -322,7 +349,7 @@ min-height: fit-content;
     border: none;
     width: 120px;
     height: 5px;
-    background-color: #174bc5;
+    background-color: #7acbe9;
     border-radius: 10px;
     margin-bottom: 20px;
 }
@@ -334,7 +361,7 @@ min-height: fit-content;
     outline: none;
     padding-left: 25px;
     font-weight: 500;
-    color: #174bc5;
+    color: #7acbe9;
     border-radius: 50px;
 }
 
@@ -353,14 +380,18 @@ min-height: fit-content;
     align-items: center;
     padding: 15px 30px;
     font-size: 16px;
-    color: #fff7d7;
     gap: 10px;
     border: none;
     border-radius: 50px;
-    background: #51666b;
+    transition: all 300ms ease;
+    background: #8ab4bf;
+    color: #395258;
     cursor: pointer;
 }
-
+.contact-left button:hover{
+    background: #b8dce6;
+    color: #fff7d7;
+    }
 /*footer*/
 footer{
     height: 21vh;
@@ -461,5 +492,22 @@ footer p{
     }
     .contact-inputs{
         width: 80vw;
+    }
+    .about-section {
+        padding: 5rem 2rem;
+    }
+
+    #about {
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 320px;
+    }
+
+    .about-text {
+        width: 100%;
     }
 }
