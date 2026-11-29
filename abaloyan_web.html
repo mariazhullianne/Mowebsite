@@ -22,50 +22,37 @@
             <ul class="nav-menu" id="nav-menu">
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#portfolio" class="nav-link">Portfolio</a></li> 
+                <li><a href="#projects" class="nav-link">Projects</a></li> 
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
         </nav>
     </header>
     <main>
 
-    <!-- Hero -->
-<section class="section">
-  
-  <div class="section_container">
-          <div class="content">
-    <h1> Maria Zhullianne Abaloyan </h1>
+    <!-- about -->
+<section class="about-section" id="about">
+  <div class="about-image">
+    <img src="Drawn Portraitt.png" alt="Portrait of Maria:D">
+  </div>
+    <div class="section-container">
+    <div class="about-text">
+      <h1>Maria Zhullianne Abaloyan</h1>
     <p class="description">Hello! I am a future Game designer and developer who strives to use my power in Poetry and Arts together in making games
        that can inspire and catch the deeper feelings of my players!</p>
-    
-       <div class="action_btns">
-        <button class="portfolio">Portfolio</button>
-        <button class="contact_me">Contact me</button>
+ 
+       <div class="about-btns">
+        <button class="btn btn-prof" onclick="location.href='#projects'">Portfolio</button>
+        <button class="btn btn-con" onclick="location.href='#contact'">Contact me</button>
       </div>
-    </div>
-  <div class="image">
-    <img src="Drawn Portraitt.png" alt="Portrait of Maria:D"> 
-  </div>
+  </div> 
   </div>
 </section>
 
-    </section>
-
-<section id="about">
-  <div class="container">
-    <h2 id="about-title">About Me</h2>
-    <div class="about-grid">
-        <p>I am a student</p>
-      <div class="">
-      </div>
-      
-    </div>
-  </div>
-</section>
 
     <!-- Skills -->
-<section class="skills">
-    <h2>Technical Skills</h2> 
+<section class="skills" id="skills">
+    <h2 class="skill-title">Technical and other Skills</h2> 
+    <div class="skill-grid">
     <article class="s-card">
       <h3>Front-End Development</h3>
     <ul>
@@ -78,7 +65,7 @@
 
 
       <article class="s-card">
-      <h3>Databases</h3>
+      <h3>Database management</h3>
     <ul>
       <li id="sk">MySQL</li>
       <li id="sk">MariaDB</li>
@@ -113,69 +100,83 @@
       <li id="sk">Analyzing data</li>
     </ul>
     </article>
+  </div>
 </section>
 
-  </div>
+<br><br>
 
     <!-- Portfolio -->
-<section id="portfolio" class="section dark" aria-labelledby="port-title">
-  <div class="container">
-    <h2 id="port-title">Projects &amp; Web Applications</h2>
-    
+<section id="projects" class="portfolio">
+  <h2 class="port-title">My Projects</h2>
+  
+  <div class="portfolio-grid">
+  
+    <div class="portfolio-card">
+      <img src="" alt="">
+    <h3>self-dev portfolio </h3>
+    <p>A more detailed about me website.</p>
+      <div  class="proj">
+        <button  class="btn-proj" onclick="location.href='https://zhullianneabaloyan.wixsite.com/mogatto'">check it out!</button>
+      </div>
+  </div>
+
+  <div class="portfolio-card">
+    <img src="" alt="">
+    <h3>Artworks</h3>
+    <p>A gallery just filled of my artworks that I made during as an activity
+      during my senior high school days.
+    </p>
+      <div  class="proj">
+        <button  class="btn-proj">check it out!</button>
+      </div>
+  </div>
+
+  <div class="portfolio-card">
+    <img src="" alt="">
+    <h3> E-commerce Webpage </h3>
+    <p>A project that was used as practice for my tesda exam.</p>
+      <div  class="prj">
+        <button class="btn-proj">check it out!</button>
+      </div>
   </div>
 </section>
 
 
     <!-- Contact -->
-<section id="contact" class="section" aria-labelledby="contact-title">
-  <div class="container">
-    <h2 id="contact-title">Contact</h2>
-    <div class="contact-grid">
-      <div class="card">
-        <h3>Maria Zhullianne</h3>
-        <p>Philippines</p>
-        <h4>Email</h4>
-        <p><a href="#"></a><br><a href=""></a></p>
-        <h4>Phone</h4>
-        <p><a href="#"></a><br><a href="#"></a></p>
-        <h4>Profiles</h4>
-
-      <form class="card form" action="30098b5ea92ce106d1fddb9c2a418586" method="POST">
-        <input type="hidden" name="_cc" value="">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-        <label for="f-name">Name</label>
-        <input id="f-name" name="name" type="text" autocomplete="name" required>
-        <label for="f-email">Email</label>
-        <input id="f-email" name="email" type="email" autocomplete="email" required>
-        <label for="f-subject">Subject</label>
-        <input id="f-subject" name="_subject" type="text" required>
-        <label for="f-message">Message</label>
-        <textarea id="f-message" name="message" rows="5" required></textarea>
-        <button class="btn btn-primary" type="submit">Send Message</button>
-        <p class="note">Your message is sent by email to Maria Zhullianne, who can reply to the address you enter above.</p>
+<section id="contact">
+    <div class="contact-container">
+      <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+        <div class="contact-left-title">
+          <h4>Contact me</h4>
+          <hr>
+        </div>
+        <input type="hidden" name="access_key" value="cf04c38d-2e4f-420e-aca6-3cd0e970e7b2">
+        <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required>
+        <input type="email" name="email" placeholder="Your email" class="contact-inputs" required>
+        <textarea name="message" placeholder="Your Message" class="contact-inputs" required></textarea>
+        <button type="submit">Submit</button>
       </form>
     </div>
-  </div> 
-</section> 
+</section>
+
 </main>
 
+<!-- footer -->
 <footer class="footer">
-  <div class="f-logo">
-    <a href="#" class="logo">Mostrologist</a>
-    </div>
-    <nav aria-label="Footer-nav">
-      <ul class="footer-links">
-        <li><a href="#" class="f-link">About</a></li>
-        <li><a href="#" class="f-link">Contact</a></li>
-        <li><span class="placeholder"><i>GitHub</i></span></li>
-        <li><span class="placeholder"><i>Gmail</i></span></li>
+  <br>
+    <nav>
+      <div class="f-navbar">
+      <ul class="f-nav-menu">
+        <li><a href="#about" class="f-nav-link">About</a></li>
+        <li><a href="#contact" class="f-nav-link">Contact</a></li>
+        <li><span class="f-nav-link"><i>GitHub</i></span></li>
+        <li><span class="f-nav-link"><i>Gmail</i></span></li>
       </ul>
+    </div>
     </nav>
   <p class="copyright">© Maria Zhullianne. All Rights Reserved.</p>
-
 </footer>
 
-
+<script src="script_web.js"></script>
 </body>
 </html>
