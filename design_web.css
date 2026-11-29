@@ -132,7 +132,7 @@ min-height: fit-content;
 }
 .about-image{
     display: flex;
-    height: 400px;
+    height: 350px;
     width: 400px;
     margin: auto 0;
 }
